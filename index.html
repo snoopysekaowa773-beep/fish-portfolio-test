@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>海の直送便｜架空の会社ポートフォリオ</title>
+  <meta name="description" content="漁師→船長→市場の卸→街の魚屋→オンライン直販へ。海からまっすぐ、鮮度と想いを届ける架空の会社『海の直送便』のストーリーポートフォリオ。" />
+  <meta property="og:title" content="海の直送便｜架空の会社ポートフォリオ" />
+  <meta property="og:description" content="漁師→船長→市場の卸→街の魚屋→オンライン直販へ。海からまっすぐ、鮮度と想いを届ける架空の会社『海の直送便』のストーリーポートフォリオ。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <style>
+    :root{
+      --brand:#0ea5e9;           /* アクア */
+      --brand-ink:#0369a1;       /* 濃いアクア */
+      --accent:#10b981;          /* ミント */
+      --ink:#0f172a;             /* 文字色 */
+      --muted:#475569;           /* 補助文字 */
+      --bg:#f8fafc;              /* 背景 */
+      --surface:#ffffff;         /* カード */
+      --ring: rgba(14,165,233,.35);
+      --radius: 18px;
+      --shadow: 0 6px 24px rgba(2,6,23,.08);
+    }
+    html{scroll-behavior:smooth}
+    body{margin:0; font-family: system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,\"Apple Color Emoji\",\"Segoe UI Emoji\"; color:var(--ink); background:var(--bg)}
+    a{color:var(--brand)}
+    .container{width:min(1100px, 92%); margin-inline:auto}
+    /* Header */
+    header{position:sticky; top:0; z-index:50; background:rgba(255,255,255,.85); backdrop-filter:saturate(180%) blur(10px); border-bottom:1px solid #e2e8f0}
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:10px 0}
+    .logo{display:flex; align-items:center; gap:.6rem; font-weight:800; letter-spacing:.02em}
+    .logo .mark{font-size:1.2rem; line-height:1}
+    nav ul{display:flex; gap:1rem; list-style:none; margin:0; padding:0}
+    nav a{display:block; padding:.6rem .8rem; text-decoration:none; color:var(--ink); border-radius:12px}
+    nav a:hover{background:#eaf6fd}
+    .burger{display:none; background:none; border:1px solid #e2e8f0; padding:.5rem .65rem; border-radius:12px}
+    @media (max-width: 820px){
+      nav ul{display:none}
+      .burger{display:inline-flex}
+      nav[aria-expanded="true"] ul{display:flex; position:absolute; left:0; right:0; top:58px; flex-direction:column; background:white; border-bottom:1px solid #e2e8f0}
+      nav[aria-expanded="true"] a{padding:1rem}
+    }
+    /* Hero */
+    .hero{padding:72px 0}
+    .hero .wrap{display:grid; grid-template-columns: 1.15fr .85fr; gap:2rem; align-items:center}
+    .hero h1{font-size: clamp(28px, 4.5vw, 54px); line-height:1.05; margin:.2rem 0 1rem}
+    .lead{font-size: clamp(16px, 2.2vw, 20px); color:var(--muted)}
+    .cta{display:flex; gap:.8rem; margin-top:1.2rem}
+    .btn{border:none; padding:.85rem 1.1rem; border-radius:14px; font-weight:700; box-shadow:var(--shadow); cursor:pointer}
+    .btn.primary{background:var(--brand); color:white}
+    .btn.ghost{background:white; color:var(--brand-ink); border:1px solid #e2e8f0}
+    .card{background:var(--surface); border-radius:var(--radius); box-shadow:var(--shadow); padding:1.2rem}
+    .illus{aspect-ratio: 4/3; background:linear-gradient(135deg, #e0f2fe, #ccfbf1); border-radius:var(--radius); display:grid; place-items:center; font-size:58px}
+    @media (max-width: 900px){ .hero .wrap{grid-template-columns:1fr} }
+    /* Sections */
+    section{padding:64px 0}
+    section h2{font-size: clamp(24px, 3.5vw, 36px); margin:0 0 .5rem}
+    .sub{color:var(--muted); margin:0 0 1.2rem}
+    /* Story timeline */
+    .timeline{display:grid; gap:1rem}
+    .step{display:grid; grid-template-columns: 64px 1fr; gap:1rem; align-items:start; background:var(--surface); padding:1rem; border-radius:var(--radius); border:1px solid #e2e8f0}
+    .step .icon{width:64px; height:64px; display:grid; place-items:center; font-size:28px; border-radius:16px; background:#f1f5f9}
+    .step h3{margin:.2rem 0 .2rem; font-size:20px}
+    .badge{display:inline-block; font-size:12px; padding:.2rem .55rem; border-radius:999px; background:#e0f2fe; color:#075985; font-weight:700}
+    /* Services */
+    .grid{display:grid; gap:1rem; grid-template-columns: repeat(3, 1fr)}
+    @media (max-width: 960px){ .grid{grid-template-columns:1fr 1fr} }
+    @media (max-width: 640px){ .grid{grid-template-columns:1fr} }
+    .service .title{font-weight:800; margin:.2rem 0}
+    .muted{color:var(--muted)}
+    /* Products */
+    .product{display:grid; grid-template-rows: 160px auto; gap:.6rem}
+    .thumb{border-radius:14px; background:linear-gradient(135deg, #e2e8f0, #cbd5e1); display:grid; place-items:center; font-size:40px}
+    .price{font-weight:800}
+    /* Sustainability */
+    .list{display:grid; gap:.6rem}
+    .list li{background:var(--surface); border:1px solid #e2e8f0; padding:.8rem 1rem; border-radius:14px}
+    /* Contact */
+    form{display:grid; gap:.8rem}
+    input, textarea{font:inherit; padding:.8rem 1rem; border-radius:12px; border:1px solid #cbd5e1; outline: none}
+    input:focus, textarea:focus{box-shadow:0 0 0 4px var(--ring); border-color:#7dd3fc}
+    footer{padding:40px 0; color:#475569}
+    .note{font-size:13px; color:#64748b}
+    .kbd{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; background:#e2e8f0; border-radius:8px; padding:.08rem .45rem}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "海の直送便（架空）",
+    "url": "",
+    "sameAs": [],
+    "description": "漁師から始まった架空の会社。市場卸、街の魚屋を経てオンライン直販へ。",
+    "logo": ""
+  }
+  </script>
+</head>
+<body>
+  <a class="visually-hidden" href="#main">コンテンツへスキップ</a>
+  <header>
+    <div class="container nav">
+      <div class="logo"><span class="mark" aria-hidden>🌊🐟</span><span>海の直送便（架空）</span></div>
+      <nav id="site-nav" aria-label="主ナビゲーション" aria-expanded="false">
+        <button class="burger" aria-controls="site-nav" aria-label="メニューを開閉" onclick="toggleNav()">☰</button>
+        <ul>
+          <li><a href="#story">ストーリー</a></li>
+          <li><a href="#services">サービス</a></li>
+          <li><a href="#products">商品例</a></li>
+          <li><a href="#sustain">サステナビリティ</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container wrap">
+        <div>
+          <p class="badge">架空の会社ポートフォリオ</p>
+          <h1>漁師から、ネット直販へ。<br>海からの"最短距離"でお届けします。</h1>
+          <p class="lead">沿岸の若手漁師として始まり、漁船の船長、市場での卸、街の魚屋を経て、現在はインターネットで新鮮な魚を「卸が直接」販売する会社へ。現場の目利きと責任で、鮮度と想いをまっすぐに。</p>
+          <div class="cta">
+            <a class="btn primary" href="#story">ストーリーを見る</a>
+            <a class="btn ghost" href="#contact">まずは問い合わせ</a>
+          </div>
+          <p class="note" style="margin-top:.8rem">※本サイトは作品・学習用のデモです。実在の取引は行っていません。</p>
+        </div>
+        <div class="card">
+          <div class="illus" aria-hidden>🛥️📦🧊</div>
+          <p class="muted" style="margin:.8rem 0 0">コールドチェーン／早朝水揚げ→選別→梱包→当日出荷までの流れを可視化</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="story">
+      <div class="container">
+        <h2>会社の歩み（架空）</h2>
+        <p class="sub">海で生まれ、現場で鍛え、街で磨き、オンラインで広げる。変わらないのは「良い魚を、正直に」。</p>
+        <div class="timeline">
+          <div class="step">
+            <div class="icon" aria-hidden>🎣</div>
+            <div>
+              <h3>2008 — 沿岸の若手漁師として出発</h3>
+              <p class="muted">小さな乗合船で沿岸漁を学ぶ。海況と魚の機嫌を身体で覚え、選別の眼を養う。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="icon" aria-hidden>🧑‍✈️</div>
+            <div>
+              <h3>2012 — 漁船の船長に就任</h3>
+              <p class="muted">クルーを率いて操業。天候判断とリスク管理、品質基準の徹底をチーム文化に。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="icon" aria-hidden>🏛️</div>
+            <div>
+              <h3>2016 — 市場へ本格卸</h3>
+              <p class="muted">適正な温度管理とトレーサビリティを整備し、安定出荷を実現。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="icon" aria-hidden>🏪</div>
+            <div>
+              <h3>2019 — 街の魚屋を開業</h3>
+              <p class="muted">お客様の声に直接触れ、カット・下処理・レシピ提案まで一気通貫で提供。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="icon" aria-hidden>🛒</div>
+            <div>
+              <h3>2023 — オンライン直販を開始</h3>
+              <p class="muted">卸が直接、当日水揚げの鮮魚を発送。冷蔵・冷凍を使い分け、最短でお届け。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="icon" aria-hidden>🌱</div>
+            <div>
+              <h3>2025 — サステナブルな操業へ</h3>
+              <p class="muted">選択的漁法の採用、過剰在庫は加工・寄付に回しロス削減。海と共に生きる事業へ。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2>サービス</h2>
+        <p class="sub">卸の目線と小売の温度感で、プロにもご家庭にも。</p>
+        <div class="grid">
+          <div class="card service">
+            <div class="title">飲食店向け 卸直送</div>
+            <p class="muted">サイズ規格・キロ単価でのご提案。下処理・フィレ対応も可能（要相談）。</p>
+          </div>
+          <div class="card service">
+            <div class="title">個人向け D2C</div>
+            <p class="muted">旬の詰め合わせや「刺身用」指定など、使い切りやすいセットをお届け。</p>
+          </div>
+          <div class="card service">
+            <div class="title">定期便・ギフト</div>
+            <p class="muted">月1回の定期便や贈答用化粧箱に対応。のし・メッセージカード同梱も。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="container">
+        <h2>商品例（デモ）</h2>
+        <p class="sub">以下は作品用の架空サンプルです。価格・内容は実在しません。</p>
+        <div class="grid">
+          <div class="card product">
+            <div class="thumb" aria-hidden>🧊🐟</div>
+            <div>
+              <div class="title">朝どれ三点セット</div>
+              <p class="muted">刺身・焼き・煮付けのバランスが良い旬魚を厳選。</p>
+              <div class="price">¥3,800（デモ）</div>
+            </div>
+          </div>
+          <div class="card product">
+            <div class="thumb" aria-hidden>🍣</div>
+            <div>
+              <div class="title">刺身用盛り合わせ</div>
+              <p class="muted">血抜き＆神経締め個体中心。到着後すぐに盛れます。</p>
+              <div class="price">¥4,800（デモ）</div>
+            </div>
+          </div>
+          <div class="card product">
+            <div class="thumb" aria-hidden>🦐</div>
+            <div>
+              <div class="title">浜ゆでボイルセット</div>
+              <p class="muted">エビ・カニなどを浜で一気に塩茹で。再加熱不要。</p>
+              <div class="price">¥5,200（デモ）</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sustain">
+      <div class="container">
+        <h2>サステナビリティ</h2>
+        <p class="sub">海の恵みを次世代へ。操業から流通まで、環境配慮を当たり前に。</p>
+        <ul class="list">
+          <li>選択的漁法の採用で混獲を抑制。 幼魚は海へ返します。</li>
+          <li>コールドチェーンを徹底し、品質劣化と廃棄を最小化。</li>
+          <li>余剰魚は加工・まかない・寄付に回し、フードロス削減。</li>
+          <li>港の清掃・資材のリサイクルを地域と協働で実施。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>お問い合わせ</h2>
+        <p class="sub">デモサイトのため送信は行われません。<span class="note">（メールリンクは有効です）</span></p>
+        <div class="card">
+          <p>メールでのご連絡： <a href="mailto:demo@example.com?subject=%E3%80%90%E6%B5%B7%E3%81%AE%E7%9B%B4%E9%80%81%E4%BE%BF%EF%BC%88%E6%9E%B6%E7%A9%BA%EF%BC%89%E3%80%91%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">demo@example.com</a></p>
+          <form onsubmit="event.preventDefault(); alert('デモのため送信は行いません。メールリンクをご利用ください。');">
+            <input type="text" name="name" placeholder="お名前（デモ）" aria-label="お名前（デモ）" />
+            <input type="email" name="email" placeholder="メールアドレス（デモ）" aria-label="メールアドレス（デモ）" />
+            <textarea name="msg" rows="4" placeholder="お問い合わせ内容（デモ）" aria-label="お問い合わせ内容（デモ）"></textarea>
+            <button class="btn primary" type="submit">送信（デモ）</button>
+          </form>
+          <p class="note" style="margin-top:.6rem">実際のフォーム運用は <span class="kbd">mailto:</span> を使うか、Netlify Forms などの外部サービスと連携してください。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>© <span id="year"></span> 海の直送便（架空） — ポートフォリオ用途のみ</div>
+    </div>
+  </footer>
+
+  <script>
+    const toggleNav = ()=>{
+      const nav = document.getElementById('site-nav');
+      const expanded = nav.getAttribute('aria-expanded') === 'true';
+      nav.setAttribute('aria-expanded', String(!expanded));
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
